@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cek-ca"
+version = "0.1.0"
+description = "AI agent cek contract address token Solana — memo keamanan Bahasa Indonesia dari data CoinGecko onchain + Solana RPC"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+cek-ca = "cek_ca.cli:main"
+
+[tool.setuptools]
+packages = ["cek_ca"]

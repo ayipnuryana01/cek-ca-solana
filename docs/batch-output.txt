@@ -1,0 +1,8 @@
+Simbol          Skor  Vonis       CA
+Bonk              98  AMAN        DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+$WIF              98  AMAN        EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm
+POPCAT            95  AMAN        7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr
+kittylick         30  HINDARI     FPT2dsyohKpVn5mGSdtCUiAoWHLzTB4VcQ4v35Appump
+Bonk              10  HINDARI     BonkUg9t46HnxF4erZzmnB4Ae6oEcDS4V66zqUoUhwWY
+
+Data: CoinGecko API + Solana RPC publik. Skor heuristik, bukan saran keuangan. DYOR.
